@@ -6,6 +6,8 @@ Welcome to the Basic Programming Projects Wiki! This wiki serves as a comprehens
 - [Getting Started](Getting-Started)
 - [Contribution Guidelines](Contribution-Guidelines)
 - [Best Practices](Best-Practices)
+- [Review Process](Review-Process)
+- [Resources](Resource)
 - [FAQ](FAQ)
 
 ---
