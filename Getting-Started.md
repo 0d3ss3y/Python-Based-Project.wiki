@@ -1,4 +1,4 @@
-# Getting Started
+# Navigation
 
 ## Prerequisites
 - Basic understanding of programming concepts
